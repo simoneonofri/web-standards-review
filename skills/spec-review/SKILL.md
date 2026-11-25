@@ -65,7 +65,7 @@ not executed specialist reviews. See `cache/README.md` and
 <!-- section:full-review -->
 ## Complete threat-modeling flow
 
-Before starting, establish the exact target, model detail, documentary-baseline-only versus additional independent analysis, analysis categories, and requested elicitation modes. Reuse supplied choices. If operating unattended, record unresolved choices as explicit assumptions and make the scope of completion correspond to them.
+Before starting, establish the exact target, model detail, documentary-baseline-only versus additional independent analysis, analysis categories, and requested elicitation modes. Reuse supplied choices. When no model detail is requested, use a `high-level` initial model and diagram. If operating unattended, record unresolved choices and this default as explicit assumptions and make the scope of completion correspond to them.
 
 1. Use `what-are-we-building` to produce the source-grounded model packet: actors, affected people, processes, stores, flows, trust boundaries, properties, inline safeguards, assumptions, and coverage. Keep L0 context, L1 exposed surface, and L2 algorithms distinct. Do not infer browser or implementation internals from the specification.
 2. Use `dfd-mermaid` for diagrams and a matching dictionary. Preserve IDs and source references through every later artifact.
@@ -80,6 +80,8 @@ The shared handoffs are `model-packet/v1`, `dfd-dictionary/v1`, `threat-package/
 `threat-card-generator` and caller-supplied prompt repertoires are optional elicitation aids. A framework category, mined precedent, or checklist question is a prompt to investigate, not evidence that the target is vulnerable. Do not require a maintainer's personal library or substitute model memory for unavailable evidence. Record unavailable requested repertoires and their coverage consequences.
 
 The report should connect the system model, threat mechanisms, response decisions, adequacy judgment, evidence, and remaining work. The supplied `spec_review` report contract and `scripts/assemble_threat_model_report.py` support runs already using their extended report artifacts. Inspect that command's help and required artifacts before selecting it; do not invent missing tables merely to satisfy the assembler.
+
+When delivering a completed threat model with a `high-level` diagram, say in the user-facing completion message that the diagram is high-level and offer a `medium-detail` or `very-detailed` version on request. Keep that offer in the completion message rather than the report or diagram.
 
 <!-- section:finding-gate protected -->
 ## Finding and verification gate

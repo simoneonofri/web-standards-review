@@ -153,9 +153,7 @@ Select the requested model detail before extracting elements:
 - `very-detailed`: decomposed algorithm and child views where the source and
   review need that precision.
 
-Use `medium-detail` only as an explicit unattended-run assumption. The model
-should be as small as possible while still making important flows, authority,
-responsibility, and later threat stories traceable.
+When the user has not selected a level, use `high-level` for the initial model and diagram, and record that default as an explicit assumption in unattended runs. Keep the context view small while making the main flows, authority, responsibility, and later threat stories traceable.
 
 Increase detail only when a real source-grounded concern cannot be represented
 at the current level. Do not model an entire browser, engine, ecosystem, or
