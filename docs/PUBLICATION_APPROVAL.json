@@ -2,12 +2,12 @@
   "schema_version": "maintainer-release-approval/v1",
   "approved": true,
   "approver": "simoneonofri",
-  "approved_on": "2026-11-14",
+  "approved_on": "2026-11-25",
   "repository": "https://github.com/simoneonofri/web-standards-review",
   "scope": "public-beta",
-  "approval_basis": "Explicit maintainer request on 2026-11-14 to add the Web Standards Review skills architecture diagram and the offline Miner Knowledge / Threat Knowledge and write-considerations flow to the public README. This is a documentation update to the already published 20-skill public marketplace.",
-  "verified_source_commit": "c17e1366094475b5f06f89cc482b63c9020a0ae5",
-  "content_digest": "sha256:dcd78e86e71d716aa067148b1cfcfd796da9f50b1e789599340af0bb398c973f",
+  "approval_basis": "Explicit maintainer confirmation on 2026-11-25 to push the prepared high-level-diagram-default branch to the public Web Standards Review repository. The reviewed change updates spec-review and what-are-we-building and their portable entrypoints; the two published knowledge caches remain unchanged.",
+  "verified_source_commit": "e933c7b3237576acc3c5cbd5159b4b5dd2dacce2",
+  "content_digest": "sha256:9ed25595cda7c29b53dacacb45ee9e130743a14364d7e013b1f52bf977194d96",
   "license": "W3C-20150513",
   "license_version_url": "https://www.w3.org/copyright/software-license-2023/",
   "excluded_content": [
@@ -21,7 +21,8 @@
     "Miner Knowledge offline question index (287 records)",
     "Threat Knowledge author-written routing-only cache (169 records)",
     "Offline fallback and full dual-provider reconciliation workflow",
-    "Did We Do a Good Enough Job? and security/privacy PR authoring triggers"
+    "Did We Do a Good Enough Job? and security/privacy PR authoring triggers",
+    "High-level default for an initial threat-model diagram when no detail level is requested"
   ],
   "cache_sha256": {
     "miner-knowledge-v1.zip": "1554419a8f9926906f45a87e6bdcb2dd7cde2d87022432f0cd6616fea68dd5f5",
